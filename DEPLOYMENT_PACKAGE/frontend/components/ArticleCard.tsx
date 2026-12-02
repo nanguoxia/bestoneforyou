@@ -46,7 +46,7 @@ export function ArticleCard({
       <article className="bg-white rounded-2xl overflow-hidden shadow-card hover:shadow-soft transition-all duration-300 border border-slate-100">
         {/* 图片容器 */}
         <div className="relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-brand-light to-slate-100">
-          {article.featuredImage && !article.featuredImage.includes('/images/') && (
+          {article.featuredImage && !article.featuredImage.startsWith('/images/') && (
             <img
               src={article.featuredImage}
               alt={article.title}
